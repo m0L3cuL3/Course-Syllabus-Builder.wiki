@@ -1,4 +1,4 @@
-# Pre-requisites
+# Pre-requisites (Self-Hosted/Cloud Hosting)
 * Ubuntu 20.04
 * Curl
 * NodeJS w/ nvm
@@ -8,4 +8,8 @@
 * Docker
 * MariaDB
 * Redis
+* Course Syllabus Builder App
+
+# Pre-requisites (Frappe Cloud)
+* Frappe v13
 * Course Syllabus Builder App
