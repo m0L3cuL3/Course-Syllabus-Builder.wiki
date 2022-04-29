@@ -4,7 +4,7 @@
 Course Syllabus Builder is a web-based application that allows college faculty to create and manage course syllabuses. Our application uses the [Frappe Framework](https://frappeframework.com/) and is hosted on their dedicated cloud server [Frappe Cloud](https://frappecloud.com).
 
 ## Scope and Limitations
-Course Syllabus Builder is only available at [Xavier University - Ateneo de Cagayan](https://www.xu.edu.ph/). Specifically, the **College of Computer Studies**. The limitation of this application, it only supports syllabus formats in different departments in CCS (College of Computer Studies).
+Course Syllabus Builder is only currently available for [Xavier University - Ateneo de Cagayan](https://www.xu.edu.ph/). Specifically, the **College of Computer Studies**. The limitation of this application, it only supports syllabus formats in different departments in CCS (College of Computer Studies).
 
 ## Features
 * Supports Multiple Formats
